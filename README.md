@@ -1,2 +1,0 @@
-# Tamagotchi
-KiCad Tamagotchi project
