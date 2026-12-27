@@ -9,7 +9,7 @@
 | Buzzer | 1 | $1.97 | [AliExpress](https://www.aliexpress.us/item/3256808575302547.html) |
 | Battery | 1 | $7.99 | [Amazon](https://www.amazon.com/dp/B0DPZVBKMY) |
 | Shipping | 1 | $5.00 | — |
-| **Total** | — | **$29.92** | — |
+| **Total** | — | **$24.92** | — |
 
 ## What is it
 
